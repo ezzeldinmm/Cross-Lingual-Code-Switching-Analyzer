@@ -1500,6 +1500,10 @@ Decisions already made and frozen for this plan:
     lexicon normalization, Arabizi = inverse lexicon + transliteration fallback, English = a
     small glossary labeled illustrative. No MT model, no BLEU claim, no change to the
     three-model comparison.
+20. **The assignment PDF's AI/LLM-only branch is explicitly not followed.** That branch says to
+    use Wizard of Wikipedia and ignore the main functionality; per the team's instruction we
+    ignore that branch and build the normal Option 1 analyzer with EESA + Haifa/Sabty +
+    Lebanese Arabizi. No WoW data or WoW-specific code is used anywhere in this repository.
 
 ---
 
