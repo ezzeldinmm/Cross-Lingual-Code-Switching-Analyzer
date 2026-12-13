@@ -46,9 +46,9 @@ covers the eight required topics.
 | `data/external/arabizi_lebanese.jsonl` | **done, frozen** (3,196 rows) |
 | Data analysis report + CSVs | done for the frozen splits (`reports/data_analysis/final/`) |
 | Models, training loop, metrics, evaluate, baselines, audit | done |
-| Tests | 8 pass + 1 skip locally, 9 pass with cached XLM-R tokenizer |
+| Tests | 21 pass + 1 optional tokenizer-snapshot skip locally |
 | Final 3-way split | **done** (`scripts/build_final.py`) |
-| EESA CSV → JSONL script | **missing** (`data/eesa/*.jsonl` exists without a pinned converter) |
+| EESA CSV → JSONL script | **done** (`scripts/import_eesa.py`, byte-identical rebuild) |
 | Team annotation sample | **empty** (`data/annotation/`) |
 | Trained checkpoints / test results | **none** |
 | Colab notebook | not written (only `kaggle/01_OPTION1_MANUAL.ipynb`) |
@@ -56,8 +56,9 @@ covers the eight required topics.
 Phase 0 fixes already landed: both conditions are frozen with manifests; defaults point at
 `data/prepared_final_aug`; the scratch vocabulary is padded to 40,002/2,050; the audit plot uses
 the new manifest schema; `requirements-colab.txt`, `requirements-demo.txt`, and `.gitignore`
-exist. Remaining: Streamlit/render scaffolding, a pinned EESA converter, and team annotation.
-See PLAN.md §3 for the authoritative state.
+exist; `scripts/import_eesa.py` rebuilds EESA byte-for-byte; the Streamlit demo and deterministic
+render layer are scaffolded with tests. Remaining: the team annotation sample and the first
+Colab pilot. See PLAN.md §3 for the authoritative state.
 
 ## 2. Data: what we have and what we must understand
 

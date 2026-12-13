@@ -183,6 +183,8 @@ class Runner:
         return dict(
             key=self.entry.key,
             label=self.entry.label,
+            architecture=self.entry.architecture,
+            parameters=self.parameters,
             description=self.entry.description,
             tokens=tagged,
             input_view="normalized" if use_normalized else "raw",

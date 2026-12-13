@@ -117,7 +117,7 @@ def partition(tokens: list[dict], lids: list[str | None] | None = None) -> list[
     return groups
 
 
-def arabic_items(tokens: list[dict], groups: list[str], values: list[str],
+def to_arabic(tokens: list[dict], groups: list[str], values: list[str],
                  glossary: Glossary, with_glossary: bool) -> list[str]:
     items = []
     for token, group, value in zip(tokens, groups, values, strict=True):
@@ -130,7 +130,7 @@ def arabic_items(tokens: list[dict], groups: list[str], values: list[str],
     return items
 
 
-def arabizi_items(tokens: list[dict], groups: list[str], values: list[str],
+def to_arabizi(tokens: list[dict], groups: list[str], values: list[str],
                   inverse: dict[str, str], glossary: Glossary) -> list[str]:
     items = []
     for token, group, value in zip(tokens, groups, values, strict=True):
@@ -144,7 +144,7 @@ def arabizi_items(tokens: list[dict], groups: list[str], values: list[str],
     return items
 
 
-def english_items(tokens: list[dict], groups: list[str], values: list[str],
+def to_english(tokens: list[dict], groups: list[str], values: list[str],
                   glossary: Glossary) -> list[str]:
     canonical = tuple(
         value.casefold() if group in ("arabic", "arabizi") else token["surface"].casefold()
@@ -188,9 +188,9 @@ def views(tokens: list[dict], lids: list[str | None], lexicon: dict,
     inverse = inverse or inverse_lexicon(lexicon, glossary)
     return {
         "arabic_lexicon_only": detokenize(
-            arabic_items(tokens, groups, values, glossary, with_glossary=False)),
+            to_arabic(tokens, groups, values, glossary, with_glossary=False)),
         "arabic_with_glossary": detokenize(
-            arabic_items(tokens, groups, values, glossary, with_glossary=True)),
-        "arabizi": detokenize(arabizi_items(tokens, groups, values, inverse, glossary)),
-        "english_glossary": detokenize(english_items(tokens, groups, values, glossary)),
+            to_arabic(tokens, groups, values, glossary, with_glossary=True)),
+        "arabizi": detokenize(to_arabizi(tokens, groups, values, inverse, glossary)),
+        "english_glossary": detokenize(to_english(tokens, groups, values, glossary)),
     }

@@ -5,8 +5,8 @@ from pathlib import Path
 import pytest
 
 from codeswitch.render import (Glossary, demo_lexicon, inverse_lexicon, load_glossary,
-                               partition, transliterate, views)
-from codeswitch.text import tokenize
+                               partition, to_arabic, to_arabizi, transliterate, views)
+from codeswitch.text import tokenize, view
 
 ROOT = Path(__file__).resolve().parents[1]
 GLOSSARY = ROOT / "data/lexicon/render_glossary.csv"
@@ -60,6 +60,41 @@ def test_inverse_lexicon_prefers_latin_frequent_forms():
                               frequencies={"ana": 4, "2ana": 9, "أنـا": 99})
     # Latin beats Arabic script, then frequency, then length, then text.
     assert inverse == {"أنا": "2ana", "جدًا": "gedan"}
+
+
+def test_alignment_and_oov_surfaces_are_preserved():
+    tokens = tokenize("لسه zzz movie")
+    lids = ["AR", "OTHER", "EN"]
+    groups = partition(tokens, lids)
+    values = ["لسه", "zzz", "movie"]
+    glossary = Glossary()
+    arabic = to_arabic(tokens, groups, values, glossary, with_glossary=False)
+    arabizi = to_arabizi(tokens, groups, values, {}, glossary)
+    assert arabic == ["لسه", "zzz", "movie"]
+    assert arabizi[1:] == ["zzz", "movie"]
+    assert len(arabic) == len(arabizi) == len(tokens)
+
+
+def test_glossary_changes_only_listed_words():
+    tokens = tokenize("movie song")
+    lids = ["EN", "EN"]
+    groups = partition(tokens, lids)
+    glossary = Glossary(arabic={"movie": "فيلم"})
+    assert to_arabic(tokens, groups, ["movie", "song"], glossary, with_glossary=True) == [
+        "فيلم", "song"]
+
+
+def test_accepted_pairs_round_trip_arabic_to_arabizi_to_arabic():
+    lexicon = {"lesa": "لسه", "shayf": "شايف", "helwa": "حلوة"}
+    inverse = inverse_lexicon(lexicon)
+    tokens = tokenize("لسه شايف helwa")
+    lids = ["AR", "AR", "AR"]
+    groups = partition(tokens, lids)
+    values = ["لسه", "شايف", "حلوة"]
+    arabizi = to_arabizi(tokens, groups, values, inverse, Glossary())
+    assert arabizi == ["lesa", "shayf", "helwa"]
+    back = tokenize(" ".join(arabizi))
+    assert view(back, lexicon, True) == values
 
 
 def test_unknown_glossary_kind_fails_loudly(tmp_path):

@@ -140,7 +140,7 @@ Design principles:
 | `data/external/arabizi_lebanese.jsonl` | **done, frozen** (3,196 rows, group-aware split) |
 | Data analysis report + CSVs | done for the frozen splits (`reports/data_analysis/final/`) |
 | Models, training loop, metrics, evaluate, baselines, audit | done |
-| Tests | 8 pass + 1 skip locally; 9 pass with cached XLM-R tokenizer |
+| Tests | 21 pass + 1 optional tokenizer-snapshot skip locally |
 | Final 3-way split | **done** (`build_final.py`, both conditions) |
 | EESA CSV → JSONL script | **done** (`scripts/import_eesa.py`, byte-identical rebuild) |
 | Team annotation sample | **empty** (`data/annotation/`) |
@@ -1375,18 +1375,25 @@ data/lexicon/render_glossary.csv  # small, hand-checked en↔ar demo glossary (c
   (tokens rendered by transliteration rather than a known pair).
 - **English view**: report **glossary coverage only** (fraction of content words mapped). No BLEU,
   no “translation accuracy”, because it is not a translation model.
-- Every view keeps the original token count and order; no token may be dropped.
+- The **Arabic** and **Arabizi** views keep exactly one rendered item per original token, in
+  order; no token may be dropped. The **English** view is word-aligned when no template matches,
+  but a reviewed template may reorder/merge words (as in the golden example); the UI labels it
+  illustrative.
 - UI labels: “Arabic view (lexicon)”, “Arabizi view (inverse lexicon)”, “English view
   (glossary, illustrative)”.
 
-### 18.6 Tests
+### 18.6 Tests (`tests/test_render.py`, 10 tests)
 
-1. Every view has exactly one rendered item per original token, in order.
-2. OOV surfaces are preserved, never dropped.
-3. Accepted lexicon pairs round-trip (`Arabic → Arabizi → Arabic`).
-4. The glossary changes only listed words; everything else is untouched.
-5. `movie` stays `movie` in the lexicon-only Arabic view.
-6. The worked example above is a golden test for `views()`.
+1. The worked example above is a golden test for all four views.
+2. `movie` stays `movie` in the lexicon-only Arabic view.
+3. The glossary changes only listed words; everything else is untouched.
+4. Arabic/Arabizi views keep one item per token and preserve OOV surfaces.
+5. Accepted lexicon pairs round-trip (`Arabic → Arabizi → Arabic`).
+6. `partition()` maps `AR` + Latin script to Arabizi (there is no `ARABIZI` LID class).
+7. Transliteration is deterministic and used only when no inverse pair exists.
+8. Inverse-lexicon ranking prefers Latin, then frequency, length, and text.
+9. The demo glossary is merged into a copy; the training lexicon is never mutated.
+10. Unknown glossary kinds fail loudly instead of being silently ignored.
 
 ### 18.7 Cost
 
@@ -1518,7 +1525,7 @@ Done:
    language views, per-card errors and latency.
 9. ✅ `src/codeswitch/render.py` + `data/lexicon/render_glossary.csv`; functions are
    `partition`, `views`, `demo_lexicon`, `inverse_lexicon`, `transliterate`; the golden example
-   and six edge tests pass (`tests/test_render.py`, 7 tests).
+   and ten tests pass (`tests/test_render.py`).
 10. ✅ `scripts/analyze_final.py` regenerated `reports/data_analysis/final/` from both frozen
     manifests; `build_final.py` reruns are byte-identical.
 

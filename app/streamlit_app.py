@@ -91,8 +91,10 @@ def render_card(key: str, label: str, result: dict, device: str) -> None:
     if "error" in result:
         st.error(result["error"])
         return
-    st.markdown(f'<div class="meta">{html.escape(result.get("description", ""))}</div>',
-                unsafe_allow_html=True)
+    st.markdown(
+        f'<div class="meta">{html.escape(result.get("architecture", ""))} · '
+        f'{result.get("parameters", 0) / 1e6:.1f}M params · '
+        f'{html.escape(result.get("description", ""))}</div>', unsafe_allow_html=True)
     st.markdown(chips(result["tokens"]), unsafe_allow_html=True)
     st.markdown(
         f'<div class="view" dir="auto"><b>{result["input_view"].title()}:</b> '
@@ -155,6 +157,10 @@ with st.sidebar:
         st.markdown(f"{'🟢' if ok else '🔴'} {label}")
 
     st.divider()
+    if st.button("Reload models", use_container_width=True):
+        st.cache_resource.clear()
+        st.cache_data.clear()
+        st.rerun()
     if st.button("Clear chat", use_container_width=True):
         st.session_state.messages = []
     st.caption("Checkpoints are never committed. Set CODESWITCH_REGISTRY or add "
