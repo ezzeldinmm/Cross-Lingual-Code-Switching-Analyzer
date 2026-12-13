@@ -1,0 +1,24 @@
+{
+  "scratch": {
+    "label": "Scratch Transformer",
+    "architecture": "scratch",
+    "task": "joint",
+    "characters": false,
+    "checkpoint": "runs/scratch_joint_aug/best.pt",
+    "description": "2-block encoder with learned positions; joint LID + sentiment heads."
+  },
+  "xlmr_separate": {
+    "label": "XLM-R (separate)",
+    "architecture": "xlmr",
+    "lid_checkpoint": "runs/xlmr_lid_aug/best.pt",
+    "sentiment_checkpoint": "runs/xlmr_sent_aug/best.pt",
+    "description": "Two independent XLM-R fine-tunes: one for LID, one for sentiment."
+  },
+  "xlmr_joint": {
+    "label": "XLM-R (shared encoder)",
+    "architecture": "xlmr",
+    "task": "joint",
+    "checkpoint": "runs/xlmr_joint_aug/best.pt",
+    "description": "One shared XLM-R encoder with three heads, trained jointly."
+  }
+}

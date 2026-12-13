@@ -1,0 +1,9 @@
+# Training dependencies for Google Colab.
+# Colab already provides a CUDA-compatible torch, so torch is intentionally not pinned here.
+torch
+transformers>=4.57,<5
+scikit-learn>=1.7,<2
+matplotlib>=3.10,<4
+regex>=2025.9.1
+pytest>=8.4,<10
+openpyxl>=3.1,<4

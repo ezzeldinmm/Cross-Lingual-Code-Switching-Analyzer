@@ -1,0 +1,22 @@
+kind,source,target
+normalize,انا,أنا
+normalize,lesa,لسه
+normalize,shayf,شايف
+normalize,helwa,حلوة
+normalize,جدآ,جدًا
+arabic,movie,فيلم
+inverse,أنا,ana
+inverse,لسه,lesa
+inverse,شايف,shayf
+inverse,حلوة,helwa
+inverse,جدًا,gedan
+inverse,فيلم,film
+word,أنا,I
+word,لسه,just
+word,شايف,saw
+word,حلوة,nice
+word,جدًا,very
+word,فيلم,film
+word,كانت,was
+word,el,the
+template,أنا لسه شايف movie حلوة جدًا,I just saw a very nice movie.

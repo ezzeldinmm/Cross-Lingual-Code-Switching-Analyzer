@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Third-party corpora and frozen text-derived splits: keep them out of git.
+data/raw/
+data/eesa/
+data/source_splits/
+data/prepared/
+data/prepared_franco750/
+data/prepared_final/
+data/prepared_final_aug/
+data/external/
+data/annotation/
+
+# Checkpoints and run artifacts are large and may contain raw predictions.
+runs/
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Generated report figures that can be rebuilt from the frozen split.
+reports/generated/
+
+# Pre-freeze analysis artifacts that quote raw corpus text: keep them local (licensing).
+reports/data_analysis/analysis.json
+reports/data_analysis/normalization_changes.csv
+reports/data_analysis/near_duplicate_candidates.csv
+
+# Release archives.
+releases/*.zip
+
+# Local Streamlit secrets and checkpoint overrides.
+.streamlit/secrets.toml
+app/registry.local.json

@@ -1,0 +1,8 @@
+{
+  "data/prepared_franco750/train.jsonl": "8d405453a551e66806d038e86fe6f2ad28f5b2943e5240d2de9572a77b1b0432",
+  "data/prepared_franco750/dev.jsonl": "01d5f47de7f2667e11a2460ff1f1d2af5e67740ac9bfc11aa60cee7b03ffdd11",
+  "data/prepared_franco750/lexicon.json": "3d8264949b436c7fdcec44a91de3fef3e8507324402a590bcfb533c7de4d324c",
+  "data/prepared_franco750/franco_candidates.jsonl": "a07bbadff1de3ab156cfcf11121154b26af8eeb20d063fadaf0c8d4f02653d72",
+  "data/source_splits/train.jsonl": "1a7786991f4b1adfc69676c1397f3039e0b1dc62030dce671536d9351ccb6d9c",
+  "data/source_splits/dev.jsonl": "d0043b08ba53f8072551bfbd738bd6d1e6164847a0c541c7b8fe34bb520fe3d6"
+}

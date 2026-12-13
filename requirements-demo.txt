@@ -1,0 +1,5 @@
+# Streamlit demo dependencies (CPU is enough for one short post).
+streamlit>=1.40,<2
+torch>=2.4
+transformers>=4.57,<5
+regex>=2025.9.1

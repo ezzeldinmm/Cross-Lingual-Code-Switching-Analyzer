@@ -1,0 +1,2025 @@
+{
+  "provisional": true,
+  "arabizi_highlights": {
+    "None": 2684,
+    "Foul language": 117,
+    "Sarcasm": 114,
+    "Saying": 34,
+    "Sectarianism": 14,
+    "Bullying": 61,
+    "Joke": 114,
+    "Known fact": 21,
+    "Courtesy words": 34,
+    "Sexism": 2,
+    "Racism": 1
+  },
+  "arabizi_split": {
+    "train": {
+      "posts": 2237,
+      "tokens": 25927,
+      "types": 8761,
+      "lid": {
+        "AR": 0,
+        "EN": 0,
+        "NE": 0,
+        "OTHER": 0
+      },
+      "unlabeled": 25927,
+      "sentiment": {
+        "POS": 471,
+        "NEG": 1333,
+        "NEU": 433
+      },
+      "scripts": {
+        "latin": 22235,
+        "other": 3680,
+        "arabic": 12
+      },
+      "token_lengths": {
+        "min": 1.0,
+        "p50": 9.0,
+        "p90": 22.0,
+        "p95": 28.0,
+        "p99": 44.0,
+        "max": 84.0
+      },
+      "char_lengths": {
+        "min": 4.0,
+        "p50": 47.0,
+        "p90": 117.0,
+        "p95": 138.0,
+        "p99": 230.0,
+        "max": 369.0
+      },
+      "switches": {},
+      "changed_tokens": 789,
+      "changed_posts": 615,
+      "emoji_posts": 346,
+      "diacritic_posts": 0,
+      "tatweel_posts": 0,
+      "elongation_posts": 432,
+      "direction_posts": 0
+    },
+    "dev": {
+      "posts": 479,
+      "tokens": 5313,
+      "types": 2469,
+      "lid": {
+        "AR": 0,
+        "EN": 0,
+        "NE": 0,
+        "OTHER": 0
+      },
+      "unlabeled": 5313,
+      "sentiment": {
+        "POS": 101,
+        "NEG": 285,
+        "NEU": 93
+      },
+      "scripts": {
+        "latin": 4535,
+        "other": 774,
+        "arabic": 4
+      },
+      "token_lengths": {
+        "min": 1.0,
+        "p50": 9.0,
+        "p90": 22.0,
+        "p95": 25.0,
+        "p99": 39.0,
+        "max": 56.0
+      },
+      "char_lengths": {
+        "min": 3.0,
+        "p50": 45.0,
+        "p90": 110.0,
+        "p95": 134.0,
+        "p99": 165.0,
+        "max": 266.0
+      },
+      "switches": {},
+      "changed_tokens": 172,
+      "changed_posts": 133,
+      "emoji_posts": 74,
+      "diacritic_posts": 0,
+      "tatweel_posts": 0,
+      "elongation_posts": 100,
+      "direction_posts": 0
+    },
+    "test": {
+      "posts": 480,
+      "tokens": 5405,
+      "types": 2512,
+      "lid": {
+        "AR": 0,
+        "EN": 0,
+        "NE": 0,
+        "OTHER": 0
+      },
+      "unlabeled": 5405,
+      "sentiment": {
+        "POS": 101,
+        "NEG": 286,
+        "NEU": 93
+      },
+      "scripts": {
+        "latin": 4637,
+        "other": 765,
+        "arabic": 3
+      },
+      "token_lengths": {
+        "min": 1.0,
+        "p50": 9.0,
+        "p90": 22.0,
+        "p95": 27.0,
+        "p99": 37.0,
+        "max": 59.0
+      },
+      "char_lengths": {
+        "min": 5.0,
+        "p50": 45.0,
+        "p90": 109.0,
+        "p95": 136.0,
+        "p99": 197.0,
+        "max": 279.0
+      },
+      "switches": {},
+      "changed_tokens": 161,
+      "changed_posts": 133,
+      "emoji_posts": 64,
+      "diacritic_posts": 0,
+      "tatweel_posts": 0,
+      "elongation_posts": 89,
+      "direction_posts": 0
+    }
+  },
+  "conditions": {
+    "core": {
+      "train": {
+        "posts": 6212,
+        "tokens": 80236,
+        "types": 22459,
+        "lid": {
+          "AR": 20745,
+          "EN": 18295,
+          "NE": 436,
+          "OTHER": 8257
+        },
+        "unlabeled": 32503,
+        "sentiment": {
+          "POS": 981,
+          "NEG": 535,
+          "NEU": 694
+        },
+        "scripts": {
+          "latin": 38360,
+          "other": 11937,
+          "arabic": 29808,
+          "mixed": 131
+        },
+        "token_lengths": {
+          "min": 1.0,
+          "p50": 9.0,
+          "p90": 26.0,
+          "p95": 36.0,
+          "p99": 67.0,
+          "max": 203.0
+        },
+        "char_lengths": {
+          "min": 1.0,
+          "p50": 42.0,
+          "p90": 127.0,
+          "p95": 177.0,
+          "p99": 314.0,
+          "max": 1017.0
+        },
+        "switches": {
+          "posts_with_AR_and_EN": 1327,
+          "within": 3669,
+          "between": 16
+        },
+        "changed_tokens": 1721,
+        "changed_posts": 979,
+        "emoji_posts": 1600,
+        "diacritic_posts": 80,
+        "tatweel_posts": 25,
+        "elongation_posts": 760,
+        "direction_posts": 73,
+        "sources": {
+          "eesa": {
+            "posts": 2210,
+            "tokens": 32503,
+            "types": 9937,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 32503,
+            "sentiment": {
+              "POS": 981,
+              "NEG": 535,
+              "NEU": 694
+            },
+            "scripts": {
+              "latin": 5650,
+              "other": 6057,
+              "arabic": 20743,
+              "mixed": 53
+            },
+            "token_lengths": {
+              "min": 2.0,
+              "p50": 11.0,
+              "p90": 29.0,
+              "p95": 39.0,
+              "p99": 64.0,
+              "max": 190.0
+            },
+            "char_lengths": {
+              "min": 7.0,
+              "p50": 51.0,
+              "p90": 138.0,
+              "p95": 186.0,
+              "p99": 280.0,
+              "max": 569.0
+            },
+            "switches": {},
+            "changed_tokens": 9,
+            "changed_posts": 8,
+            "emoji_posts": 749,
+            "diacritic_posts": 42,
+            "tatweel_posts": 15,
+            "elongation_posts": 537,
+            "direction_posts": 19
+          },
+          "haifa": {
+            "posts": 2055,
+            "tokens": 23809,
+            "types": 7560,
+            "lid": {
+              "AR": 5834,
+              "EN": 13356,
+              "NE": 0,
+              "OTHER": 4619
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 18508,
+              "other": 3308,
+              "arabic": 1993
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 24.0,
+              "p95": 32.0,
+              "p99": 55.0,
+              "max": 166.0
+            },
+            "char_lengths": {
+              "min": 1.0,
+              "p50": 39.0,
+              "p90": 117.0,
+              "p95": 149.0,
+              "p99": 255.0,
+              "max": 859.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 491,
+              "within": 1046,
+              "between": 16
+            },
+            "changed_tokens": 391,
+            "changed_posts": 266,
+            "emoji_posts": 310,
+            "diacritic_posts": 25,
+            "tatweel_posts": 1,
+            "elongation_posts": 42,
+            "direction_posts": 2
+          },
+          "sabty": {
+            "posts": 1947,
+            "tokens": 23924,
+            "types": 9036,
+            "lid": {
+              "AR": 14911,
+              "EN": 4939,
+              "NE": 436,
+              "OTHER": 3638
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 14202,
+              "other": 2572,
+              "arabic": 7072,
+              "mixed": 78
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 7.0,
+              "p90": 25.0,
+              "p95": 40.0,
+              "p99": 82.0,
+              "max": 203.0
+            },
+            "char_lengths": {
+              "min": 1.0,
+              "p50": 36.0,
+              "p90": 126.0,
+              "p95": 199.0,
+              "p99": 442.0,
+              "max": 1017.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 836,
+              "within": 2623
+            },
+            "changed_tokens": 1321,
+            "changed_posts": 705,
+            "emoji_posts": 541,
+            "diacritic_posts": 13,
+            "tatweel_posts": 9,
+            "elongation_posts": 181,
+            "direction_posts": 52
+          }
+        },
+        "vocab_size": 22332
+      },
+      "dev": {
+        "posts": 1224,
+        "tokens": 14980,
+        "types": 6739,
+        "lid": {
+          "AR": 2763,
+          "EN": 2207,
+          "NE": 43,
+          "OTHER": 960
+        },
+        "unlabeled": 9007,
+        "sentiment": {
+          "POS": 210,
+          "NEG": 344,
+          "NEU": 170
+        },
+        "scripts": {
+          "latin": 9194,
+          "other": 2079,
+          "arabic": 3690,
+          "mixed": 17
+        },
+        "token_lengths": {
+          "min": 1.0,
+          "p50": 9.0,
+          "p90": 25.0,
+          "p95": 33.0,
+          "p99": 55.0,
+          "max": 161.0
+        },
+        "char_lengths": {
+          "min": 2.0,
+          "p50": 44.0,
+          "p90": 121.0,
+          "p95": 152.0,
+          "p99": 262.0,
+          "max": 843.0
+        },
+        "switches": {
+          "posts_with_AR_and_EN": 171,
+          "within": 426,
+          "between": 1
+        },
+        "changed_tokens": 411,
+        "changed_posts": 272,
+        "emoji_posts": 245,
+        "diacritic_posts": 10,
+        "tatweel_posts": 3,
+        "elongation_posts": 208,
+        "direction_posts": 9,
+        "oov": {
+          "tokens": 14980,
+          "oov": 4143,
+          "rate": 0.2766
+        },
+        "sources": {
+          "arabizi_le": {
+            "posts": 479,
+            "tokens": 5313,
+            "types": 2469,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 5313,
+            "sentiment": {
+              "POS": 101,
+              "NEG": 285,
+              "NEU": 93
+            },
+            "scripts": {
+              "latin": 4535,
+              "other": 774,
+              "arabic": 4
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 22.0,
+              "p95": 25.0,
+              "p99": 39.0,
+              "max": 56.0
+            },
+            "char_lengths": {
+              "min": 3.0,
+              "p50": 45.0,
+              "p90": 110.0,
+              "p95": 134.0,
+              "p99": 165.0,
+              "max": 266.0
+            },
+            "switches": {},
+            "changed_tokens": 172,
+            "changed_posts": 133,
+            "emoji_posts": 74,
+            "diacritic_posts": 0,
+            "tatweel_posts": 0,
+            "elongation_posts": 100,
+            "direction_posts": 0,
+            "oov": {
+              "tokens": 5313,
+              "oov": 2202,
+              "rate": 0.4145
+            }
+          },
+          "eesa": {
+            "posts": 245,
+            "tokens": 3694,
+            "types": 1915,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 3694,
+            "sentiment": {
+              "POS": 109,
+              "NEG": 59,
+              "NEU": 77
+            },
+            "scripts": {
+              "arabic": 2440,
+              "other": 619,
+              "latin": 632,
+              "mixed": 3
+            },
+            "token_lengths": {
+              "min": 2.0,
+              "p50": 11.0,
+              "p90": 31.0,
+              "p95": 39.0,
+              "p99": 48.0,
+              "max": 65.0
+            },
+            "char_lengths": {
+              "min": 9.0,
+              "p50": 55.0,
+              "p90": 134.0,
+              "p95": 188.0,
+              "p99": 245.0,
+              "max": 319.0
+            },
+            "switches": {},
+            "changed_tokens": 1,
+            "changed_posts": 1,
+            "emoji_posts": 75,
+            "diacritic_posts": 5,
+            "tatweel_posts": 2,
+            "elongation_posts": 72,
+            "direction_posts": 3,
+            "oov": {
+              "tokens": 3694,
+              "oov": 675,
+              "rate": 0.1827
+            }
+          },
+          "haifa": {
+            "posts": 255,
+            "tokens": 3328,
+            "types": 1717,
+            "lid": {
+              "AR": 1033,
+              "EN": 1727,
+              "NE": 0,
+              "OTHER": 568
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 2464,
+              "other": 415,
+              "arabic": 449
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 29.0,
+              "p95": 36.0,
+              "p99": 57.0,
+              "max": 130.0
+            },
+            "char_lengths": {
+              "min": 2.0,
+              "p50": 42.0,
+              "p90": 129.0,
+              "p95": 168.0,
+              "p99": 263.0,
+              "max": 573.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 62,
+              "within": 144,
+              "between": 1
+            },
+            "changed_tokens": 83,
+            "changed_posts": 49,
+            "emoji_posts": 35,
+            "diacritic_posts": 4,
+            "tatweel_posts": 0,
+            "elongation_posts": 5,
+            "direction_posts": 0,
+            "oov": {
+              "tokens": 3328,
+              "oov": 650,
+              "rate": 0.1953
+            }
+          },
+          "sabty": {
+            "posts": 245,
+            "tokens": 2645,
+            "types": 1621,
+            "lid": {
+              "AR": 1730,
+              "EN": 480,
+              "NE": 43,
+              "OTHER": 392
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 1563,
+              "other": 271,
+              "arabic": 797,
+              "mixed": 14
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 6.0,
+              "p90": 21.0,
+              "p95": 35.0,
+              "p99": 64.0,
+              "max": 161.0
+            },
+            "char_lengths": {
+              "min": 2.0,
+              "p50": 32.0,
+              "p90": 113.0,
+              "p95": 179.0,
+              "p99": 339.0,
+              "max": 843.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 109,
+              "within": 282
+            },
+            "changed_tokens": 155,
+            "changed_posts": 89,
+            "emoji_posts": 61,
+            "diacritic_posts": 1,
+            "tatweel_posts": 1,
+            "elongation_posts": 31,
+            "direction_posts": 6,
+            "oov": {
+              "tokens": 2645,
+              "oov": 616,
+              "rate": 0.2329
+            }
+          }
+        }
+      },
+      "test": {
+        "posts": 1802,
+        "tokens": 22697,
+        "types": 9204,
+        "lid": {
+          "AR": 2537,
+          "EN": 2125,
+          "NE": 83,
+          "OTHER": 1011
+        },
+        "unlabeled": 16941,
+        "sentiment": {
+          "POS": 464,
+          "NEG": 483,
+          "NEU": 351
+        },
+        "scripts": {
+          "latin": 10318,
+          "other": 3648,
+          "arabic": 8704,
+          "mixed": 27
+        },
+        "token_lengths": {
+          "min": 1.0,
+          "p50": 9.0,
+          "p90": 25.0,
+          "p95": 33.0,
+          "p99": 59.0,
+          "max": 121.0
+        },
+        "char_lengths": {
+          "min": 2.0,
+          "p50": 44.0,
+          "p90": 123.0,
+          "p95": 161.0,
+          "p99": 279.0,
+          "max": 542.0
+        },
+        "switches": {
+          "posts_with_AR_and_EN": 165,
+          "within": 423
+        },
+        "changed_tokens": 382,
+        "changed_posts": 260,
+        "emoji_posts": 431,
+        "diacritic_posts": 20,
+        "tatweel_posts": 7,
+        "elongation_posts": 327,
+        "direction_posts": 12,
+        "oov": {
+          "tokens": 22697,
+          "oov": 5819,
+          "rate": 0.2564
+        },
+        "sources": {
+          "arabizi_le": {
+            "posts": 480,
+            "tokens": 5405,
+            "types": 2512,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 5405,
+            "sentiment": {
+              "POS": 101,
+              "NEG": 286,
+              "NEU": 93
+            },
+            "scripts": {
+              "latin": 4637,
+              "other": 765,
+              "arabic": 3
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 22.0,
+              "p95": 27.0,
+              "p99": 37.0,
+              "max": 59.0
+            },
+            "char_lengths": {
+              "min": 5.0,
+              "p50": 45.0,
+              "p90": 109.0,
+              "p95": 136.0,
+              "p99": 197.0,
+              "max": 279.0
+            },
+            "switches": {},
+            "changed_tokens": 161,
+            "changed_posts": 133,
+            "emoji_posts": 64,
+            "diacritic_posts": 0,
+            "tatweel_posts": 0,
+            "elongation_posts": 89,
+            "direction_posts": 0,
+            "oov": {
+              "tokens": 5405,
+              "oov": 2262,
+              "rate": 0.4185
+            }
+          },
+          "eesa": {
+            "posts": 818,
+            "tokens": 11536,
+            "types": 4669,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 11536,
+            "sentiment": {
+              "POS": 363,
+              "NEG": 197,
+              "NEU": 258
+            },
+            "scripts": {
+              "arabic": 7514,
+              "latin": 1838,
+              "other": 2166,
+              "mixed": 18
+            },
+            "token_lengths": {
+              "min": 2.0,
+              "p50": 10.0,
+              "p90": 28.0,
+              "p95": 36.0,
+              "p99": 59.0,
+              "max": 121.0
+            },
+            "char_lengths": {
+              "min": 8.0,
+              "p50": 48.0,
+              "p90": 136.0,
+              "p95": 169.0,
+              "p99": 264.0,
+              "max": 542.0
+            },
+            "switches": {},
+            "changed_tokens": 5,
+            "changed_posts": 5,
+            "emoji_posts": 260,
+            "diacritic_posts": 17,
+            "tatweel_posts": 7,
+            "elongation_posts": 203,
+            "direction_posts": 8,
+            "oov": {
+              "tokens": 11536,
+              "oov": 2312,
+              "rate": 0.2004
+            }
+          },
+          "haifa": {
+            "posts": 255,
+            "tokens": 2605,
+            "types": 1349,
+            "lid": {
+              "AR": 660,
+              "EN": 1435,
+              "NE": 0,
+              "OTHER": 510
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 2004,
+              "other": 358,
+              "arabic": 243
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 8.0,
+              "p90": 20.0,
+              "p95": 28.0,
+              "p99": 46.0,
+              "max": 83.0
+            },
+            "char_lengths": {
+              "min": 4.0,
+              "p50": 35.0,
+              "p90": 97.0,
+              "p95": 140.0,
+              "p99": 193.0,
+              "max": 404.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 55,
+              "within": 110
+            },
+            "changed_tokens": 49,
+            "changed_posts": 32,
+            "emoji_posts": 33,
+            "diacritic_posts": 1,
+            "tatweel_posts": 0,
+            "elongation_posts": 4,
+            "direction_posts": 0,
+            "oov": {
+              "tokens": 2605,
+              "oov": 510,
+              "rate": 0.1958
+            }
+          },
+          "sabty": {
+            "posts": 249,
+            "tokens": 3151,
+            "types": 1860,
+            "lid": {
+              "AR": 1877,
+              "EN": 690,
+              "NE": 83,
+              "OTHER": 501
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 1839,
+              "other": 359,
+              "mixed": 9,
+              "arabic": 944
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 7.0,
+              "p90": 27.0,
+              "p95": 43.0,
+              "p99": 86.0,
+              "max": 98.0
+            },
+            "char_lengths": {
+              "min": 2.0,
+              "p50": 36.0,
+              "p90": 130.0,
+              "p95": 230.0,
+              "p99": 459.0,
+              "max": 485.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 110,
+              "within": 313
+            },
+            "changed_tokens": 167,
+            "changed_posts": 90,
+            "emoji_posts": 74,
+            "diacritic_posts": 2,
+            "tatweel_posts": 0,
+            "elongation_posts": 31,
+            "direction_posts": 4,
+            "oov": {
+              "tokens": 3151,
+              "oov": 735,
+              "rate": 0.2333
+            }
+          }
+        }
+      }
+    },
+    "aug": {
+      "train": {
+        "posts": 8449,
+        "tokens": 106163,
+        "types": 29539,
+        "lid": {
+          "AR": 20745,
+          "EN": 18295,
+          "NE": 436,
+          "OTHER": 8257
+        },
+        "unlabeled": 58430,
+        "sentiment": {
+          "POS": 1452,
+          "NEG": 1868,
+          "NEU": 1127
+        },
+        "scripts": {
+          "latin": 60595,
+          "other": 15617,
+          "arabic": 29820,
+          "mixed": 131
+        },
+        "token_lengths": {
+          "min": 1.0,
+          "p50": 9.0,
+          "p90": 25.0,
+          "p95": 34.0,
+          "p99": 60.0,
+          "max": 203.0
+        },
+        "char_lengths": {
+          "min": 1.0,
+          "p50": 44.0,
+          "p90": 125.0,
+          "p95": 164.0,
+          "p99": 285.0,
+          "max": 1017.0
+        },
+        "switches": {
+          "posts_with_AR_and_EN": 1327,
+          "within": 3669,
+          "between": 16
+        },
+        "changed_tokens": 2510,
+        "changed_posts": 1594,
+        "emoji_posts": 1946,
+        "diacritic_posts": 80,
+        "tatweel_posts": 25,
+        "elongation_posts": 1192,
+        "direction_posts": 73,
+        "sources": {
+          "arabizi_le": {
+            "posts": 2237,
+            "tokens": 25927,
+            "types": 8761,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 25927,
+            "sentiment": {
+              "POS": 471,
+              "NEG": 1333,
+              "NEU": 433
+            },
+            "scripts": {
+              "latin": 22235,
+              "other": 3680,
+              "arabic": 12
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 22.0,
+              "p95": 28.0,
+              "p99": 44.0,
+              "max": 84.0
+            },
+            "char_lengths": {
+              "min": 4.0,
+              "p50": 47.0,
+              "p90": 117.0,
+              "p95": 138.0,
+              "p99": 230.0,
+              "max": 369.0
+            },
+            "switches": {},
+            "changed_tokens": 789,
+            "changed_posts": 615,
+            "emoji_posts": 346,
+            "diacritic_posts": 0,
+            "tatweel_posts": 0,
+            "elongation_posts": 432,
+            "direction_posts": 0
+          },
+          "eesa": {
+            "posts": 2210,
+            "tokens": 32503,
+            "types": 9937,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 32503,
+            "sentiment": {
+              "POS": 981,
+              "NEG": 535,
+              "NEU": 694
+            },
+            "scripts": {
+              "latin": 5650,
+              "other": 6057,
+              "arabic": 20743,
+              "mixed": 53
+            },
+            "token_lengths": {
+              "min": 2.0,
+              "p50": 11.0,
+              "p90": 29.0,
+              "p95": 39.0,
+              "p99": 64.0,
+              "max": 190.0
+            },
+            "char_lengths": {
+              "min": 7.0,
+              "p50": 51.0,
+              "p90": 138.0,
+              "p95": 186.0,
+              "p99": 280.0,
+              "max": 569.0
+            },
+            "switches": {},
+            "changed_tokens": 9,
+            "changed_posts": 8,
+            "emoji_posts": 749,
+            "diacritic_posts": 42,
+            "tatweel_posts": 15,
+            "elongation_posts": 537,
+            "direction_posts": 19
+          },
+          "haifa": {
+            "posts": 2055,
+            "tokens": 23809,
+            "types": 7560,
+            "lid": {
+              "AR": 5834,
+              "EN": 13356,
+              "NE": 0,
+              "OTHER": 4619
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 18508,
+              "other": 3308,
+              "arabic": 1993
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 24.0,
+              "p95": 32.0,
+              "p99": 55.0,
+              "max": 166.0
+            },
+            "char_lengths": {
+              "min": 1.0,
+              "p50": 39.0,
+              "p90": 117.0,
+              "p95": 149.0,
+              "p99": 255.0,
+              "max": 859.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 491,
+              "within": 1046,
+              "between": 16
+            },
+            "changed_tokens": 391,
+            "changed_posts": 266,
+            "emoji_posts": 310,
+            "diacritic_posts": 25,
+            "tatweel_posts": 1,
+            "elongation_posts": 42,
+            "direction_posts": 2
+          },
+          "sabty": {
+            "posts": 1947,
+            "tokens": 23924,
+            "types": 9036,
+            "lid": {
+              "AR": 14911,
+              "EN": 4939,
+              "NE": 436,
+              "OTHER": 3638
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 14202,
+              "other": 2572,
+              "arabic": 7072,
+              "mixed": 78
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 7.0,
+              "p90": 25.0,
+              "p95": 40.0,
+              "p99": 82.0,
+              "max": 203.0
+            },
+            "char_lengths": {
+              "min": 1.0,
+              "p50": 36.0,
+              "p90": 126.0,
+              "p95": 199.0,
+              "p99": 442.0,
+              "max": 1017.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 836,
+              "within": 2623
+            },
+            "changed_tokens": 1321,
+            "changed_posts": 705,
+            "emoji_posts": 541,
+            "diacritic_posts": 13,
+            "tatweel_posts": 9,
+            "elongation_posts": 181,
+            "direction_posts": 52
+          }
+        },
+        "vocab_size": 29384
+      },
+      "dev": {
+        "posts": 1224,
+        "tokens": 14980,
+        "types": 6739,
+        "lid": {
+          "AR": 2763,
+          "EN": 2207,
+          "NE": 43,
+          "OTHER": 960
+        },
+        "unlabeled": 9007,
+        "sentiment": {
+          "POS": 210,
+          "NEG": 344,
+          "NEU": 170
+        },
+        "scripts": {
+          "latin": 9194,
+          "other": 2079,
+          "arabic": 3690,
+          "mixed": 17
+        },
+        "token_lengths": {
+          "min": 1.0,
+          "p50": 9.0,
+          "p90": 25.0,
+          "p95": 33.0,
+          "p99": 55.0,
+          "max": 161.0
+        },
+        "char_lengths": {
+          "min": 2.0,
+          "p50": 44.0,
+          "p90": 121.0,
+          "p95": 152.0,
+          "p99": 262.0,
+          "max": 843.0
+        },
+        "switches": {
+          "posts_with_AR_and_EN": 171,
+          "within": 426,
+          "between": 1
+        },
+        "changed_tokens": 411,
+        "changed_posts": 272,
+        "emoji_posts": 245,
+        "diacritic_posts": 10,
+        "tatweel_posts": 3,
+        "elongation_posts": 208,
+        "direction_posts": 9,
+        "oov": {
+          "tokens": 14980,
+          "oov": 3069,
+          "rate": 0.2049
+        },
+        "sources": {
+          "arabizi_le": {
+            "posts": 479,
+            "tokens": 5313,
+            "types": 2469,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 5313,
+            "sentiment": {
+              "POS": 101,
+              "NEG": 285,
+              "NEU": 93
+            },
+            "scripts": {
+              "latin": 4535,
+              "other": 774,
+              "arabic": 4
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 22.0,
+              "p95": 25.0,
+              "p99": 39.0,
+              "max": 56.0
+            },
+            "char_lengths": {
+              "min": 3.0,
+              "p50": 45.0,
+              "p90": 110.0,
+              "p95": 134.0,
+              "p99": 165.0,
+              "max": 266.0
+            },
+            "switches": {},
+            "changed_tokens": 172,
+            "changed_posts": 133,
+            "emoji_posts": 74,
+            "diacritic_posts": 0,
+            "tatweel_posts": 0,
+            "elongation_posts": 100,
+            "direction_posts": 0,
+            "oov": {
+              "tokens": 5313,
+              "oov": 1212,
+              "rate": 0.2281
+            }
+          },
+          "eesa": {
+            "posts": 245,
+            "tokens": 3694,
+            "types": 1915,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 3694,
+            "sentiment": {
+              "POS": 109,
+              "NEG": 59,
+              "NEU": 77
+            },
+            "scripts": {
+              "arabic": 2440,
+              "other": 619,
+              "latin": 632,
+              "mixed": 3
+            },
+            "token_lengths": {
+              "min": 2.0,
+              "p50": 11.0,
+              "p90": 31.0,
+              "p95": 39.0,
+              "p99": 48.0,
+              "max": 65.0
+            },
+            "char_lengths": {
+              "min": 9.0,
+              "p50": 55.0,
+              "p90": 134.0,
+              "p95": 188.0,
+              "p99": 245.0,
+              "max": 319.0
+            },
+            "switches": {},
+            "changed_tokens": 1,
+            "changed_posts": 1,
+            "emoji_posts": 75,
+            "diacritic_posts": 5,
+            "tatweel_posts": 2,
+            "elongation_posts": 72,
+            "direction_posts": 3,
+            "oov": {
+              "tokens": 3694,
+              "oov": 661,
+              "rate": 0.1789
+            }
+          },
+          "haifa": {
+            "posts": 255,
+            "tokens": 3328,
+            "types": 1717,
+            "lid": {
+              "AR": 1033,
+              "EN": 1727,
+              "NE": 0,
+              "OTHER": 568
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 2464,
+              "other": 415,
+              "arabic": 449
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 29.0,
+              "p95": 36.0,
+              "p99": 57.0,
+              "max": 130.0
+            },
+            "char_lengths": {
+              "min": 2.0,
+              "p50": 42.0,
+              "p90": 129.0,
+              "p95": 168.0,
+              "p99": 263.0,
+              "max": 573.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 62,
+              "within": 144,
+              "between": 1
+            },
+            "changed_tokens": 83,
+            "changed_posts": 49,
+            "emoji_posts": 35,
+            "diacritic_posts": 4,
+            "tatweel_posts": 0,
+            "elongation_posts": 5,
+            "direction_posts": 0,
+            "oov": {
+              "tokens": 3328,
+              "oov": 596,
+              "rate": 0.1791
+            }
+          },
+          "sabty": {
+            "posts": 245,
+            "tokens": 2645,
+            "types": 1621,
+            "lid": {
+              "AR": 1730,
+              "EN": 480,
+              "NE": 43,
+              "OTHER": 392
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 1563,
+              "other": 271,
+              "arabic": 797,
+              "mixed": 14
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 6.0,
+              "p90": 21.0,
+              "p95": 35.0,
+              "p99": 64.0,
+              "max": 161.0
+            },
+            "char_lengths": {
+              "min": 2.0,
+              "p50": 32.0,
+              "p90": 113.0,
+              "p95": 179.0,
+              "p99": 339.0,
+              "max": 843.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 109,
+              "within": 282
+            },
+            "changed_tokens": 155,
+            "changed_posts": 89,
+            "emoji_posts": 61,
+            "diacritic_posts": 1,
+            "tatweel_posts": 1,
+            "elongation_posts": 31,
+            "direction_posts": 6,
+            "oov": {
+              "tokens": 2645,
+              "oov": 600,
+              "rate": 0.2268
+            }
+          }
+        }
+      },
+      "test": {
+        "posts": 1802,
+        "tokens": 22697,
+        "types": 9204,
+        "lid": {
+          "AR": 2537,
+          "EN": 2125,
+          "NE": 83,
+          "OTHER": 1011
+        },
+        "unlabeled": 16941,
+        "sentiment": {
+          "POS": 464,
+          "NEG": 483,
+          "NEU": 351
+        },
+        "scripts": {
+          "latin": 10318,
+          "other": 3648,
+          "arabic": 8704,
+          "mixed": 27
+        },
+        "token_lengths": {
+          "min": 1.0,
+          "p50": 9.0,
+          "p90": 25.0,
+          "p95": 33.0,
+          "p99": 59.0,
+          "max": 121.0
+        },
+        "char_lengths": {
+          "min": 2.0,
+          "p50": 44.0,
+          "p90": 123.0,
+          "p95": 161.0,
+          "p99": 279.0,
+          "max": 542.0
+        },
+        "switches": {
+          "posts_with_AR_and_EN": 165,
+          "within": 423
+        },
+        "changed_tokens": 382,
+        "changed_posts": 260,
+        "emoji_posts": 431,
+        "diacritic_posts": 20,
+        "tatweel_posts": 7,
+        "elongation_posts": 327,
+        "direction_posts": 12,
+        "oov": {
+          "tokens": 22697,
+          "oov": 4690,
+          "rate": 0.2066
+        },
+        "sources": {
+          "arabizi_le": {
+            "posts": 480,
+            "tokens": 5405,
+            "types": 2512,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 5405,
+            "sentiment": {
+              "POS": 101,
+              "NEG": 286,
+              "NEU": 93
+            },
+            "scripts": {
+              "latin": 4637,
+              "other": 765,
+              "arabic": 3
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 9.0,
+              "p90": 22.0,
+              "p95": 27.0,
+              "p99": 37.0,
+              "max": 59.0
+            },
+            "char_lengths": {
+              "min": 5.0,
+              "p50": 45.0,
+              "p90": 109.0,
+              "p95": 136.0,
+              "p99": 197.0,
+              "max": 279.0
+            },
+            "switches": {},
+            "changed_tokens": 161,
+            "changed_posts": 133,
+            "emoji_posts": 64,
+            "diacritic_posts": 0,
+            "tatweel_posts": 0,
+            "elongation_posts": 89,
+            "direction_posts": 0,
+            "oov": {
+              "tokens": 5405,
+              "oov": 1252,
+              "rate": 0.2316
+            }
+          },
+          "eesa": {
+            "posts": 818,
+            "tokens": 11536,
+            "types": 4669,
+            "lid": {
+              "AR": 0,
+              "EN": 0,
+              "NE": 0,
+              "OTHER": 0
+            },
+            "unlabeled": 11536,
+            "sentiment": {
+              "POS": 363,
+              "NEG": 197,
+              "NEU": 258
+            },
+            "scripts": {
+              "arabic": 7514,
+              "latin": 1838,
+              "other": 2166,
+              "mixed": 18
+            },
+            "token_lengths": {
+              "min": 2.0,
+              "p50": 10.0,
+              "p90": 28.0,
+              "p95": 36.0,
+              "p99": 59.0,
+              "max": 121.0
+            },
+            "char_lengths": {
+              "min": 8.0,
+              "p50": 48.0,
+              "p90": 136.0,
+              "p95": 169.0,
+              "p99": 264.0,
+              "max": 542.0
+            },
+            "switches": {},
+            "changed_tokens": 5,
+            "changed_posts": 5,
+            "emoji_posts": 260,
+            "diacritic_posts": 17,
+            "tatweel_posts": 7,
+            "elongation_posts": 203,
+            "direction_posts": 8,
+            "oov": {
+              "tokens": 11536,
+              "oov": 2279,
+              "rate": 0.1976
+            }
+          },
+          "haifa": {
+            "posts": 255,
+            "tokens": 2605,
+            "types": 1349,
+            "lid": {
+              "AR": 660,
+              "EN": 1435,
+              "NE": 0,
+              "OTHER": 510
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 2004,
+              "other": 358,
+              "arabic": 243
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 8.0,
+              "p90": 20.0,
+              "p95": 28.0,
+              "p99": 46.0,
+              "max": 83.0
+            },
+            "char_lengths": {
+              "min": 4.0,
+              "p50": 35.0,
+              "p90": 97.0,
+              "p95": 140.0,
+              "p99": 193.0,
+              "max": 404.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 55,
+              "within": 110
+            },
+            "changed_tokens": 49,
+            "changed_posts": 32,
+            "emoji_posts": 33,
+            "diacritic_posts": 1,
+            "tatweel_posts": 0,
+            "elongation_posts": 4,
+            "direction_posts": 0,
+            "oov": {
+              "tokens": 2605,
+              "oov": 437,
+              "rate": 0.1678
+            }
+          },
+          "sabty": {
+            "posts": 249,
+            "tokens": 3151,
+            "types": 1860,
+            "lid": {
+              "AR": 1877,
+              "EN": 690,
+              "NE": 83,
+              "OTHER": 501
+            },
+            "unlabeled": 0,
+            "sentiment": {
+              "POS": 0,
+              "NEG": 0,
+              "NEU": 0
+            },
+            "scripts": {
+              "latin": 1839,
+              "other": 359,
+              "mixed": 9,
+              "arabic": 944
+            },
+            "token_lengths": {
+              "min": 1.0,
+              "p50": 7.0,
+              "p90": 27.0,
+              "p95": 43.0,
+              "p99": 86.0,
+              "max": 98.0
+            },
+            "char_lengths": {
+              "min": 2.0,
+              "p50": 36.0,
+              "p90": 130.0,
+              "p95": 230.0,
+              "p99": 459.0,
+              "max": 485.0
+            },
+            "switches": {
+              "posts_with_AR_and_EN": 110,
+              "within": 313
+            },
+            "changed_tokens": 167,
+            "changed_posts": 90,
+            "emoji_posts": 74,
+            "diacritic_posts": 2,
+            "tatweel_posts": 0,
+            "elongation_posts": 31,
+            "direction_posts": 4,
+            "oov": {
+              "tokens": 3151,
+              "oov": 722,
+              "rate": 0.2291
+            }
+          }
+        }
+      }
+    }
+  },
+  "vocab": {
+    "core_words": 22332,
+    "aug_words": 29384,
+    "chars": 524,
+    "top_by_script": {
+      "latin": [
+        [
+          "w",
+          1136
+        ],
+        [
+          "the",
+          774
+        ],
+        [
+          "i",
+          711
+        ],
+        [
+          "el",
+          677
+        ],
+        [
+          "l",
+          675
+        ],
+        [
+          "ma",
+          597
+        ],
+        [
+          "you",
+          533
+        ],
+        [
+          "to",
+          468
+        ],
+        [
+          "ana",
+          467
+        ],
+        [
+          "ktir",
+          448
+        ],
+        [
+          "and",
+          446
+        ],
+        [
+          "a",
+          429
+        ],
+        [
+          "is",
+          333
+        ],
+        [
+          "it",
+          328
+        ],
+        [
+          "chou",
+          324
+        ],
+        [
+          "in",
+          315
+        ],
+        [
+          "ya",
+          299
+        ],
+        [
+          "of",
+          296
+        ],
+        [
+          "bas",
+          295
+        ],
+        [
+          "love",
+          237
+        ]
+      ],
+      "other": [
+        [
+          ".",
+          2683
+        ],
+        [
+          "?",
+          882
+        ],
+        [
+          "!",
+          682
+        ],
+        [
+          ",",
+          655
+        ],
+        [
+          "😂",
+          647
+        ],
+        [
+          ":",
+          644
+        ],
+        [
+          "😍",
+          530
+        ],
+        [
+          "❤",
+          527
+        ],
+        [
+          "-",
+          323
+        ],
+        [
+          "،",
+          303
+        ],
+        [
+          "❤️",
+          287
+        ],
+        [
+          "(",
+          240
+        ],
+        [
+          "😘",
+          226
+        ],
+        [
+          "؟",
+          209
+        ],
+        [
+          ")",
+          208
+        ],
+        [
+          "’",
+          187
+        ],
+        [
+          "😭",
+          185
+        ],
+        [
+          "\"",
+          172
+        ],
+        [
+          "1",
+          148
+        ],
+        [
+          "*",
+          131
+        ]
+      ],
+      "arabic": [
+        [
+          "من",
+          616
+        ],
+        [
+          "و",
+          546
+        ],
+        [
+          "في",
+          518
+        ],
+        [
+          "انا",
+          272
+        ],
+        [
+          "مش",
+          268
+        ],
+        [
+          "على",
+          259
+        ],
+        [
+          "اللي",
+          244
+        ],
+        [
+          "يا",
+          233
+        ],
+        [
+          "كل",
+          161
+        ],
+        [
+          "ده",
+          150
+        ],
+        [
+          "بس",
+          146
+        ],
+        [
+          "دي",
+          137
+        ],
+        [
+          "ما",
+          136
+        ],
+        [
+          "جدا",
+          136
+        ],
+        [
+          "الله",
+          131
+        ],
+        [
+          "الي",
+          122
+        ],
+        [
+          "ال",
+          115
+        ],
+        [
+          "الناس",
+          112
+        ],
+        [
+          "لو",
+          106
+        ],
+        [
+          "هو",
+          102
+        ]
+      ],
+      "mixed": [
+        [
+          "الـcodebase",
+          3
+        ],
+        [
+          "الcc",
+          2
+        ],
+        [
+          "الfeatures",
+          2
+        ],
+        [
+          "الpath",
+          2
+        ],
+        [
+          "الdesign",
+          2
+        ],
+        [
+          "الgraphics",
+          2
+        ],
+        [
+          "وevalution",
+          1
+        ],
+        [
+          "بsend",
+          1
+        ],
+        [
+          "كcc",
+          1
+        ],
+        [
+          "الfunction",
+          1
+        ],
+        [
+          "وsc",
+          1
+        ],
+        [
+          "الtheory",
+          1
+        ],
+        [
+          "الmedia",
+          1
+        ],
+        [
+          "الdp",
+          1
+        ],
+        [
+          "الse",
+          1
+        ],
+        [
+          "الta",
+          1
+        ],
+        [
+          "الmotivation",
+          1
+        ],
+        [
+          "الdsd",
+          1
+        ],
+        [
+          "الproject",
+          1
+        ],
+        [
+          "الload",
+          1
+        ]
+      ]
+    }
+  }
+}
